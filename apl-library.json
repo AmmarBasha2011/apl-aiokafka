@@ -1,0 +1,20 @@
+{
+  "name": "aiokafka",
+  "package": "aiokafka",
+  "version": "1.0.0",
+  "title": "مكتبة aiokafka — عميل كافكا غير متزامن للغة APL",
+  "description": "عميل كافكا غير متزامن. كلمات عربية للغة APL تلف حزمة aiokafka.",
+  "entry": "aiokafka_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aiokafka"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aiokafka"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aiokafka"
+}
