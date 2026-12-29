@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة aiokafka للغة APL
 
 عميل كافكا غير متزامن. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aiokafka`.
